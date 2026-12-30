@@ -2,9 +2,9 @@ name: Playwright tests
 
 on:
   push:
-    branches: [main]
+    branches: [demo]
   pull_request:
-    branches: [main]
+    branches: [demo]
   workflow_dispatch:
     inputs:
       suite:
